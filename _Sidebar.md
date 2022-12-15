@@ -1,1 +1,1 @@
-* Front-End[https://github.com/BrunoPotrikus/text-detector-front-end]
+* [Front-End](https://github.com/BrunoPotrikus/text-detector-front-end)
